@@ -1,0 +1,22 @@
+{
+  "name": "node_studies",
+  "version": "1.0.0",
+  "description": "Node js studies",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DS-Johnny/Node-study-cases.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DS-Johnny/Node-study-cases/issues"
+  },
+  "homepage": "https://github.com/DS-Johnny/Node-study-cases#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
