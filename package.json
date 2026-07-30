@@ -18,5 +18,8 @@
   "homepage": "https://github.com/DS-Johnny/Node-study-cases#readme",
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
