@@ -9,7 +9,7 @@ connectToDatabase();
 // require("./modules/path");
 // require("./modules/fs");
 // require("./modules/http");
-// require("./modules/express");
+require("./modules/express");
 // require("./src/database/connect");
 
 // const person = new Person("Giovanna");
